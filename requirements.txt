@@ -1,0 +1,6 @@
+feedparser==6.0.11
+requests==2.31.0
+beautifulsoup4==4.12.3
+html5lib==1.1
+fastapi==0.95.2
+uvicorn==0.22.0
